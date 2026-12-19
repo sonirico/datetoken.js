@@ -1,6 +1,6 @@
 {
   "name": "datetoken",
-  "version": "2.3.87",
+  "version": "2.3.88",
   "description": "Parse relative datetime tokens into date objects",
   "type": "module",
   "main": "./dist/index.cjs",
