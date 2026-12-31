@@ -306,6 +306,12 @@ describe('utils.tokenToDate', () => {
       expect(actual).toBe(expected);
     });
 
+    it('last Wednesday', () => {
+      const actual = format(tokenToDate('now/wed'), dateFormat);
+      const expected = '2018-06-13T08:39:07+00:00';
+      expect(actual).toBe(expected);
+    });
+
     it('last Tuesday', () => {
       const actual = format(tokenToDate('now/tue'), dateFormat);
       const expected = '2018-06-12T08:39:07+00:00';
@@ -316,6 +322,12 @@ describe('utils.tokenToDate', () => {
       // Since today is Monday, it should snap to today.
       const actual = format(tokenToDate('now/mon'), dateFormat);
       const expected = '2018-06-18T08:39:07+00:00';
+      expect(actual).toBe(expected);
+    });
+
+    it('next Wednesday', () => {
+      const actual = format(tokenToDate('now@wed'), dateFormat);
+      const expected = '2018-06-20T08:39:07+00:00';
       expect(actual).toBe(expected);
     });
 
