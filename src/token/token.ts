@@ -34,6 +34,7 @@ const keywords = {
   bw: TokenType.MODIFIER,
   mon: TokenType.MODIFIER,
   tue: TokenType.MODIFIER,
+  wed: TokenType.MODIFIER,
   thu: TokenType.MODIFIER,
   fri: TokenType.MODIFIER,
   sat: TokenType.MODIFIER,
